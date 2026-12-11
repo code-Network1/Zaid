@@ -72,7 +72,7 @@ html[lang="en"] .brand-text strong { font-family: var(--latin); letter-spacing: 
 .hero-copy { max-inline-size: 35rem; }
 .eyebrow { display: flex; align-items: center; gap: .5rem; color: var(--accent); font-size: .88rem; font-weight: 800; margin-block-end: .8rem; }
 html[lang="en"] .eyebrow { text-transform: uppercase; letter-spacing: .12em; }
-.hero .eyebrow, .contact-panel .eyebrow { color: var(--bright); }
+.hero .eyebrow { color: var(--bright); }
 .hero h1 { font-size: clamp(2.6rem, 4.25vw, 4.65rem); font-weight: 800; line-height: 1.16; }
 html[lang="ar"] .hero h1 { font-size: clamp(2.6rem, 4.5vw, 4.65rem); }
 .hero h1 span, .hero h1 em { display: block; }
@@ -125,7 +125,6 @@ html[lang="ar"] .hero h1 { font-size: clamp(2.6rem, 4.5vw, 4.65rem); }
 .service-slate .icon-tile { background: #e9edf9; color: #3e5387; }
 .service h3 { margin-block: .95rem .4rem; }
 .service p { color: var(--muted); font-size: .95rem; margin-block-end: .9rem; }
-.service-link { min-height: 44px; margin-block-start: auto; display: inline-flex; align-items: center; color: var(--accent); text-decoration-thickness: .08em; text-underline-offset: .3em; font-size: .88rem; font-weight: 800; }
 
 .approach { background: #eaf2fc; }
 .gallery-section { background: var(--page); }
@@ -195,16 +194,6 @@ html[lang="en"] .doctor-name { font-family: var(--latin); letter-spacing: -.025e
 .faq-list details[open] summary::after { background-size: 11px 2px, 0 0, auto; }
 .faq-list details p { margin-block-end: 1rem; color: var(--muted); max-inline-size: 43rem; }
 
-.contact-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); align-items: center; gap: clamp(1.4rem, 4vw, 4.4rem); border-radius: 1.55rem; padding: clamp(1.1rem, 4vw, 3.6rem); background: radial-gradient(ellipse at 15% 0%, #244e82, transparent 60%), var(--dark); color: #fff; }
-.contact-copy > p:not(.eyebrow) { color: #d7e5f8; margin-block-start: .6rem; }
-.demo-note { display: flex; align-items: baseline; gap: .6rem; border: 1px solid #7592b9; border-radius: .7rem; padding: .6rem .75rem; margin-block-start: 1.2rem; color: #eff6ff; font-size: .9rem; }
-.demo-note i { color: var(--bright); }
-.booking { padding: clamp(1rem, 2.3vw, 1.9rem); border-radius: 1rem; background: var(--white); color: var(--ink); }
-.booking h3 { margin-block-end: .75rem; font-size: 1.4rem; }
-.booking .form-label { font-size: .9rem; font-weight: 700; margin-block-end: .28rem; }
-.booking .form-control, .booking .form-select { min-height: 46px; background-color: #f7faff; border-color: #a9bdd6; color: var(--ink); border-radius: .55rem; }
-.booking .form-control:focus, .booking .form-select:focus { border-color: var(--accent); box-shadow: 0 0 0 .2rem #2058a130; }
-.form-status:not(:empty) { margin-block-start: .7rem; padding: .55rem .7rem; border-radius: .55rem; background: #e3efff; color: var(--ink); font-size: .9rem; }
 
 .site-footer { background: var(--white); border-block-start: 1px solid var(--line); }
 .footer-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.6rem; padding-block: 1rem; }
@@ -215,8 +204,15 @@ html[lang="en"] .doctor-name { font-family: var(--latin); letter-spacing: -.025e
 
 @media (min-width: 992px) { .menu-toggle.navbar-toggler { display: none; } }
 @media (max-width: 991.98px) {
-  .site-header .navbar > .container { justify-content: space-between; }
-  .nav-collapse { order: 3; }
+  .site-header .navbar > .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: .6rem;
+    align-items: center;
+  }
+  .site-header .brand { grid-area: 1 / 1; justify-self: start; }
+  .site-header .header-actions { grid-area: 1 / 2; justify-self: end; }
+  .nav-collapse { grid-area: 2 / 1 / 3 / -1; }
   .navbar-nav { padding-block-start: .65rem; gap: 0; }
   .site-header .brand { flex: 0 1 auto; min-inline-size: 0; }
   .site-header .brand img, .header-actions { flex: 0 0 auto; }
@@ -224,7 +220,6 @@ html[lang="en"] .doctor-name { font-family: var(--latin); letter-spacing: -.025e
   .site-header .brand-text strong { white-space: normal; }
   .nav-collapse { max-block-size: 68dvh; overflow-y: auto; }
   .navbar .nav-link { display: flex; align-items: center; min-block-size: 44px; padding-inline: .75rem; border-block-end: 1px solid var(--line); }
-  .mobile-book { margin-block: .75rem .3rem; }
   .language-toggle, .menu-toggle.navbar-toggler { min-inline-size: 44px; min-block-size: 44px; }
   .hero-copy { max-inline-size: 40rem; }
   .hero h1, html[lang="ar"] .hero h1 { font-size: clamp(1.95rem, 7.3vw, 3.65rem); }
@@ -233,7 +228,6 @@ html[lang="en"] .doctor-name { font-family: var(--latin); letter-spacing: -.025e
 }
 @media (max-width: 767.98px) {
   .section-heading { grid-template-columns: 1fr; gap: .65rem; }
-  .contact-panel { grid-template-columns: 1fr; }
 }
 @media (max-width: 575.98px) {
   :root { --section-space: 2.35rem; }
@@ -247,16 +241,11 @@ html[lang="en"] .doctor-name { font-family: var(--latin); letter-spacing: -.025e
   .hero { padding-block-start: 1.6rem; }
   .hero-intro { margin-block: .85rem 1.1rem; }
   .hero > .container > .row { --bs-gutter-y: .9rem; }
-  .hero-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-actions { display: flex; flex-wrap: wrap; }
   .hero-actions .btn { text-align: center; line-height: 1.35; }
   .gallery-grid { gap: .65rem; }
   .gallery-card { border-radius: .75rem; }
   .gallery-photo i { inset-block-end: .42rem; inset-inline-end: .42rem; inline-size: 1.85rem; block-size: 1.85rem; font-size: .8rem; }
-  .contact-panel { padding: .8rem; border-radius: 1.15rem; gap: 1rem; }
-  .contact-copy { padding: .3rem; }
-  .booking { padding: .85rem; }
-  .booking .form-control, .booking .form-select { min-block-size: 48px; font-size: 1rem; }
-  .booking button[type="submit"] { inline-size: 100%; min-block-size: 48px; }
   .footer-content nav a { display: inline-flex; align-items: center; min-block-size: 44px; }
   .hero-photo { max-inline-size: 19rem; }
   .photo-card { inset-inline-start: .85rem; inset-block-end: .85rem; max-inline-size: calc(100% - 1.7rem); }

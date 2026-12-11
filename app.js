@@ -20,7 +20,6 @@ const copy = {
     "navApproach": "عن الطبيب",
     "navJourney": "زيارتك الأولى",
     "navFaq": "أسئلة شائعة",
-    "book": "اطلب موعدًا",
     "heroTag": "عيادة الدكتور زيد هلال علوش لطب الأسنان",
     "heroTitleA": "ابتسامتك تستحق",
     "heroTitleB": "عناية تطمئن لها.",
@@ -36,7 +35,6 @@ const copy = {
     "careIntro": "اختر الخدمة التي تهمك، أو ابدأ بفحص واستشارة إذا كنت غير متأكد مما تحتاجه.",
     "checkup": "الفحص والاستشارة",
     "checkupText": "نفحص الأسنان واللثة، ونناقش معك ما لاحظناه والخطوات الممكنة.",
-    "serviceAction": "اطلب هذه الخدمة",
     "cleaning": "تنظيف الأسنان",
     "cleaningText": "تنظيف مهني، مع إرشادات للعناية اليومية بالأسنان واللثة.",
     "restorative": "العلاج الترميمي",
@@ -65,29 +63,12 @@ const copy = {
     "a2": "اختر «الفحص والاستشارة». يساعدك الطبيب بعد الفحص على فهم الخيارات المناسبة لحالتك.",
     "q3": "متى أعرف تكلفة العلاج؟",
     "a3": "تعتمد التكلفة على ما يظهره الفحص والخيار الذي تختاره. نناقش معك التكلفة المتوقعة قبل البدء.",
-    "contactTag": "المواعيد",
-    "contactTitle": "خطوتك الأولى تبدأ هنا.",
-    "contactText": "اختر الخدمة التي تهمك للبدء بتجربة طلب الموعد.",
-    "demo": "نموذج للمعاينة. لا تُرسل البيانات ولا يُحجز موعد.",
-    "bookingTitle": "طلب موعد",
-    "name": "الاسم",
-    "phone": "رقم الهاتف",
-    "visitType": "نوع الزيارة",
-    "choose": "اختر الخدمة",
-    "other": "استفسار آخر",
-    "submit": "معاينة طلب الموعد",
     "footerDemo": "موقع تعريفي تجريبي",
     "mainNavLabel": "التنقل الرئيسي",
     "brandLabel": "عيادة الدكتور زيد هلال علوش لطب الأسنان",
     "menu": "قائمة التنقل",
     "footerNavLabel": "روابط التذييل",
     "doctorAlt": "الدكتور زيد هلال علوش، طبيب أسنان",
-    "nameHint": "الاسم الكامل",
-    "phoneHint": "رقم للتواصل",
-    "askCheckup": "اطلب الفحص والاستشارة",
-    "askCleaning": "اطلب تنظيف الأسنان",
-    "askRestorative": "اطلب العلاج الترميمي",
-    "askCosmetic": "اطلب تجميل الابتسامة"
   },
   "en": {
     "navGallery": "Clinic tour",
@@ -110,7 +91,6 @@ const copy = {
     "navApproach": "About the dentist",
     "navJourney": "Your first visit",
     "navFaq": "FAQs",
-    "book": "Request a visit",
     "heroTag": "Dr. Zaid Hilal Alloush Dental Clinic",
     "heroTitleA": "Feel at ease",
     "heroTitleB": "in the dental chair.",
@@ -132,7 +112,6 @@ const copy = {
     "restorativeText": "Explore ways to repair damaged teeth and restore comfortable chewing.",
     "cosmetic": "Cosmetic dentistry",
     "cosmeticText": "Tell us what you’d like to change, and we’ll discuss suitable options after an examination.",
-    "serviceAction": "Request this service",
     "approachTag": "Meet your dentist",
     "approachTitle": "Dr. Zaid Hilal Alloush",
     "approachText": "Your visit starts with what matters to you. Dr. Zaid explains the examination findings in plain language and discusses benefits, alternatives, and expected costs before you agree on a next step.",
@@ -155,29 +134,12 @@ const copy = {
     "a2": "Choose “Checkup & consultation.” After your examination, your dentist can explain the options that fit your needs.",
     "q3": "When will I know how much treatment costs?",
     "a3": "Costs depend on the examination and the option you choose. We discuss the expected cost with you before treatment starts.",
-    "contactTag": "Appointments",
-    "contactTitle": "Take the first step.",
-    "contactText": "Choose a service to preview the appointment request.",
-    "demo": "Preview form. No data is sent and no appointment is booked.",
-    "bookingTitle": "Appointment request",
-    "name": "Name",
-    "phone": "Phone number",
-    "visitType": "Visit type",
-    "choose": "Choose a service",
-    "other": "Other enquiry",
-    "submit": "Preview appointment request",
     "footerDemo": "Demonstration website",
     "mainNavLabel": "Main navigation",
     "brandLabel": "Dr. Zaid Hilal Alloush Dental Clinic",
     "menu": "Navigation menu",
     "footerNavLabel": "Footer links",
     "doctorAlt": "Dr. Zaid Hilal Alloush, dentist",
-    "nameHint": "Full name",
-    "phoneHint": "Contact number",
-    "askCheckup": "Request a checkup and consultation",
-    "askCleaning": "Request dental cleaning",
-    "askRestorative": "Request restorative care",
-    "askCosmetic": "Request cosmetic dentistry"
   }
 };
 
@@ -185,20 +147,15 @@ const locale = {
   ar: {
     dir: "rtl", title: "عيادة الدكتور زيد هلال علوش لطب الأسنان | Dr. Zaid Hilal Alloush Dental Clinic", toggle: "EN", toggleLabel: "Switch to English",
     meta: "عيادة الدكتور زيد هلال علوش لطب الأسنان. تعرّف على الخدمات وكيف تبدأ زيارتك الأولى.",
-    status: "تمت معاينة الطلب. لم تُرسل أي بيانات ولم يُحجز موعد."
   },
   en: {
     dir: "ltr", title: "Dr. Zaid Hilal Alloush Dental Clinic", toggle: "عربي", toggleLabel: "التبديل إلى العربية",
     meta: "Explore Dr. Zaid Hilal Alloush Dental Clinic’s services and learn what to expect at your first visit.",
-    status: "Preview complete. No data was sent and no appointment was booked."
   }
 };
 
 const root = document.documentElement;
 const toggle = document.getElementById("languageToggle");
-const status = document.getElementById("formStatus");
-const form = document.getElementById("bookingForm");
-const visitType = document.getElementById("visitType");
 const menu = document.getElementById("mainNav");
 const langArCss = document.getElementById("bootstrap-ar");
 const langEnCss = document.getElementById("bootstrap-en");
@@ -230,7 +187,6 @@ function setLanguage(language) {
   toggle.lang = alternate;
   toggle.dir = locale[alternate].dir;
   toggle.setAttribute("aria-label", current.toggleLabel);
-  if (status.textContent) status.textContent = current.status;
   try { localStorage.setItem("luma-language", language); } catch {}
 }
 
@@ -250,19 +206,6 @@ menu.querySelectorAll('a[href^="#"]').forEach(link => {
       menu.addEventListener("shown.bs.collapse", () => collapse.hide(), { once: true });
     }
   });
-});
-
-document.querySelectorAll("[data-service]").forEach(link => {
-  link.addEventListener("click", () => {
-    visitType.value = link.dataset.service;
-    status.textContent = "";
-  });
-});
-
-form.addEventListener("input", () => { status.textContent = ""; });
-form.addEventListener("submit", event => {
-  event.preventDefault();
-  status.textContent = locale[root.lang].status;
 });
 
 const galleryDialog = document.getElementById("clinicGalleryDialog");

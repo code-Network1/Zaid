@@ -14,9 +14,9 @@
   <link id="bootstrap-ar" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.rtl.min.css" rel="stylesheet" integrity="sha384-fFMX5LqaHoT6olm8r/JTe3Dg4+vFEFXrVlhIo8IGs96iA+JhgKLLYwY4y2fHeyMY" crossorigin="anonymous">
   <link id="bootstrap-en" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" media="not all" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=mobile-2">
+  <link rel="stylesheet" href="styles.css?v=header-3">
   <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-  <script defer src="app.js?v=photo-only"></script>
+  <script defer src="app.js?v=header-3"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-t="skip">انتقل إلى المحتوى</a>
@@ -34,14 +34,12 @@
             <a class="nav-link" href="#clinic-gallery" data-t="navGallery">جولة العيادة</a>
             <a class="nav-link" href="#journey" data-t="navJourney">زيارتك الأولى</a>
             <a class="nav-link" href="#faq" data-t="navFaq">أسئلة شائعة</a>
-            <a class="btn btn-dark mobile-book d-lg-none" href="#contact" data-t="book">اطلب موعدًا</a>
           </div>
         </div>
         <div class="header-actions">
           <button class="language-toggle" type="button" id="languageToggle" lang="en" dir="ltr" aria-label="Switch to English">
             <i class="bi bi-globe2" aria-hidden="true"></i><span>EN</span>
           </button>
-          <a href="#contact" class="btn btn-dark d-none d-lg-inline-flex" data-t="book">اطلب موعدًا</a>
           <button class="menu-toggle navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="قائمة التنقل" data-label="menu">
             <i class="bi bi-list" aria-hidden="true"></i>
           </button>
@@ -60,7 +58,6 @@
               <h1><span data-t="heroTitleA">ابتسامتك تستحق</span><em data-t="heroTitleB">عناية تطمئن لها.</em></h1>
               <p class="hero-intro" data-t="heroIntro">من الفحص الدوري إلى تجميل الابتسامة، نسمع أسئلتك ونشرح خياراتك بوضوح لتختار الخطوة المناسبة لك.</p>
               <div class="hero-actions">
-                <a class="btn btn-accent-light" href="#contact"><i class="bi bi-calendar2-check" aria-hidden="true"></i><span data-t="book">اطلب موعدًا</span></a>
                 <a class="btn btn-outline-light" href="#care" data-t="explore">استكشف الخدمات</a>
               </div>
             </div>
@@ -95,7 +92,6 @@
               <span class="icon-tile"><i class="bi bi-clipboard2-pulse" aria-hidden="true"></i></span>
               <h3 data-t="checkup">الفحص والاستشارة</h3>
               <p data-t="checkupText">نفحص الأسنان واللثة، ونناقش معك ما لاحظناه والخطوات الممكنة.</p>
-              <a class="service-link" href="#contact" data-service="checkup" data-label="askCheckup"><span data-t="serviceAction">اطلب هذه الخدمة</span></a>
             </article>
           </div>
           <div class="col-sm-6 col-xl-3">
@@ -103,7 +99,6 @@
               <span class="icon-tile"><i class="bi bi-droplet" aria-hidden="true"></i></span>
               <h3 data-t="cleaning">تنظيف الأسنان</h3>
               <p data-t="cleaningText">تنظيف مهني، مع إرشادات للعناية اليومية بالأسنان واللثة.</p>
-              <a class="service-link" href="#contact" data-service="cleaning" data-label="askCleaning"><span data-t="serviceAction">اطلب هذه الخدمة</span></a>
             </article>
           </div>
           <div class="col-sm-6 col-xl-3">
@@ -111,7 +106,6 @@
               <span class="icon-tile"><i class="bi bi-shield-plus" aria-hidden="true"></i></span>
               <h3 data-t="restorative">العلاج الترميمي</h3>
               <p data-t="restorativeText">نناقش خيارات إصلاح الأسنان المتضررة واستعادة وظيفة المضغ.</p>
-              <a class="service-link" href="#contact" data-service="restorative" data-label="askRestorative"><span data-t="serviceAction">اطلب هذه الخدمة</span></a>
             </article>
           </div>
           <div class="col-sm-6 col-xl-3">
@@ -119,7 +113,6 @@
               <span class="icon-tile"><i class="bi bi-stars" aria-hidden="true"></i></span>
               <h3 data-t="cosmetic">تجميل الابتسامة</h3>
               <p data-t="cosmeticText">نتحدث عن التغييرات التي ترغب بها والخيارات المناسبة بعد الفحص.</p>
-              <a class="service-link" href="#contact" data-service="cosmetic" data-label="askCosmetic"><span data-t="serviceAction">اطلب هذه الخدمة</span></a>
             </article>
           </div>
         </div>
@@ -240,41 +233,6 @@
       </div>
     </section>
 
-    <section class="section contact" id="contact">
-      <div class="container">
-        <div class="contact-panel">
-          <div class="contact-copy">
-            <p class="eyebrow"><i class="bi bi-calendar2-check" aria-hidden="true"></i><span data-t="contactTag">المواعيد</span></p>
-            <h2 data-t="contactTitle">خطوتك الأولى تبدأ هنا.</h2>
-            <p data-t="contactText">اختر الخدمة التي تهمك للبدء بتجربة طلب الموعد.</p>
-            <div class="demo-note" id="bookingNote"><i class="bi bi-info-circle" aria-hidden="true"></i><span data-t="demo">نموذج للمعاينة. لا تُرسل البيانات ولا يُحجز موعد.</span></div>
-          </div>
-          <div class="booking">
-            <h3 id="bookingHeading" data-t="bookingTitle">طلب موعد</h3>
-            <form id="bookingForm" aria-labelledby="bookingHeading" aria-describedby="bookingNote">
-              <div class="row g-3">
-                <div class="col-md-6"><label class="form-label" for="patientName" data-t="name">الاسم</label><input class="form-control" id="patientName" autocomplete="off" maxlength="100" required data-placeholder="nameHint" placeholder="الاسم الكامل"></div>
-                <div class="col-md-6"><label class="form-label" for="patientPhone" data-t="phone">رقم الهاتف</label><input class="form-control" id="patientPhone" type="tel" autocomplete="off" maxlength="32" required data-placeholder="phoneHint" placeholder="رقم للتواصل"></div>
-                <div class="col-12">
-                  <label class="form-label" for="visitType" data-t="visitType">نوع الزيارة</label>
-                  <select class="form-select" id="visitType" required>
-                    <option value="" disabled selected data-t="choose">اختر الخدمة</option>
-                    <option value="checkup" data-t="checkup">الفحص والاستشارة</option>
-                    <option value="cleaning" data-t="cleaning">تنظيف الأسنان</option>
-                    <option value="restorative" data-t="restorative">العلاج الترميمي</option>
-                    <option value="cosmetic" data-t="cosmetic">تجميل الابتسامة</option>
-                    <option value="other" data-t="other">استفسار آخر</option>
-                  </select>
-                </div>
-                <div class="col-12"><button class="btn btn-dark w-100" type="submit" data-t="submit">معاينة طلب الموعد</button></div>
-              </div>
-              <p class="form-status" id="formStatus" role="status"></p>
-              <noscript><p lang="ar">فعّل JavaScript لاستخدام المعاينة.</p></noscript>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
